@@ -1,6 +1,6 @@
 {% set name = "pyexcel-ods3" %}
-{% set version = "0.6.3" %}
-{% set sha256 = "e0386b0e44278dd26d0b970c451205edddde4a17b327986f3cffa60a56583b48" %}
+{% set version = "0.6.4" %}
+{% set sha256 = "53fbab12bbef50e45bccc1762616b9a4f200c0eded56f02cbaf53e70d75781e3" %}
 
 package:
   name: {{ name|lower }}
